@@ -1,0 +1,7 @@
+UIProbe v1.03.001
+
+- Added destructive data purge controls: GUI Wipe Data (two-click confirm) and /uip
+  wipe confirm.
+- Added automatic old-session pruning (default: keep newest 8 sessions).
+- Wipe clears stored sessions/history while preserving settings; SavedVariables shrink
+  on logout/reload.

@@ -1,0 +1,6 @@
+UIProbe v1.04.000
+
+- Fixed frame-script rows so known script ownership is shown when stack attribution is
+  UNKNOWN.
+- Added UIProbe per-session memory start/stop/delta diagnostics.
+- Added top caller -> context-owner interaction summaries.

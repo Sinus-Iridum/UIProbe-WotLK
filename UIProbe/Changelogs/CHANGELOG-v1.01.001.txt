@@ -1,0 +1,4 @@
+UIProbe v1.01.001
+
+- Replaced incompatible WotLK inherited scrollbar behavior.
+- Reduced routine recorder tooltip churn.

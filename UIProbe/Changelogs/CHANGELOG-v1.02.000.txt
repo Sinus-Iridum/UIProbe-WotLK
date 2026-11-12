@@ -1,0 +1,4 @@
+UIProbe v1.02.000
+
+- Added addon-attribution console and actor/source/line evidence.
+- Separated element ownership from observed mutation actor.

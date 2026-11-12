@@ -1,0 +1,56 @@
+UIProbe for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/UIProbe-WotLK
+
+v1.05.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.05.000
+- Added console tooltips, a way to park and restore the console, and saved window
+  position.
+
+v1.04.001
+- Fixed Copy View's large multiline EditBox overlapping/intercepting the Copy/Wipe
+  action row after Ctrl+A selection.
+- Moved Copy View and destructive wipe controls into a dedicated high-level action bar
+  outside the detail ScrollFrame hit region.
+- Copy/Wipe clicks now release EditBox focus; losing focus clears the giant selection
+  highlight.
+
+v1.04.000
+- Fixed frame-script rows so known script ownership is shown when stack attribution is
+  UNKNOWN.
+- Added UIProbe per-session memory start/stop/delta diagnostics.
+- Added top caller -> context-owner interaction summaries.
+
+v1.03.001
+- Added destructive data purge controls: GUI Wipe Data (two-click confirm) and /uip
+  wipe confirm.
+- Added automatic old-session pruning (default: keep newest 8 sessions).
+- Wipe clears stored sessions/history while preserving settings; SavedVariables shrink
+  on logout/reload.
+
+v1.03.000
+- Added whole-UI frame registry and incremental new-frame detection.
+- Added lightweight all/visible snapshots and deep mouse/named-frame snapshots.
+- Added frame geometry/state/script/region collection.
+
+v1.02.000
+- Added addon-attribution console and actor/source/line evidence.
+- Separated element ownership from observed mutation actor.
+
+v1.01.002
+- Added focused filtering for aura investigation.
+
+v1.01.001
+- Replaced incompatible WotLK inherited scrollbar behavior.
+- Reduced routine recorder tooltip churn.
+
+v1.01.000
+- Added live forensic console.
+
+v1.00.000
+- Initial tooltip-forensics recorder.
+

@@ -1,0 +1,5 @@
+UIProbe v1.03.000
+
+- Added whole-UI frame registry and incremental new-frame detection.
+- Added lightweight all/visible snapshots and deep mouse/named-frame snapshots.
+- Added frame geometry/state/script/region collection.

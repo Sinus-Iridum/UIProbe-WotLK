@@ -1,0 +1,4 @@
+UIProbe v1.05.000
+
+- Added console tooltips, a way to park and restore the console, and saved window
+  position.

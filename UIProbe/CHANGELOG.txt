@@ -1,0 +1,85 @@
+UIProbe 1.05.000
+================
+- Added explanatory hover tooltips to every main-console control button, including Close, Park, tracing/recording controls, snapshot tools, filters, markers, Copy View, and Wipe Sessions.
+- Added Park Console: hides the large forensic console while leaving a small edge restore tab; active recording/tracing continues uninterrupted.
+- Added persistent main-window positioning. Dragging the console saves its position between reloads/logins.
+- Added /uip resetpos to restore the console to its default centered position and clear the saved coordinates.
+- Added /uip wipeall confirm for a full factory reset of sessions, settings, preferences, saved position, and runtime UI state. /uip resetall confirm and /uip factoryreset confirm are accepted aliases.
+- Kept /uip wipe confirm scoped to stored sessions only, preserving settings.
+
+UIProbe 1.04.001
+================
+- Fixed Copy View's large multiline EditBox overlapping/intercepting the Copy/Wipe action row after Ctrl+A selection.
+- Moved Copy View and destructive wipe controls into a dedicated high-level action bar outside the detail ScrollFrame hit region.
+- Copy/Wipe clicks now release EditBox focus; losing focus clears the giant selection highlight.
+- Renamed the GUI action to Wipe Sessions to make its scope explicit. It erases stored sessions/history, preserves settings, and still requires a second confirmation click within 5 seconds.
+
+UIProbe 1.04.000
+================
+- Reworked tooltip storage to an initial checkpoint + sequential full line diffs, eliminating duplicated full before/after snapshots on every call.
+- Copy View now exposes all changes for small tooltip diffs instead of hiding useful +1/+2 evidence.
+- Renamed live attribution semantics from Actor to Caller / Touch Source and added compact touch-chain evidence.
+- Fixed frame-script rows so known script ownership is shown when stack attribution is UNKNOWN.
+- Coalesced high-frequency events into short time buckets with exact occurrence and session-total counts.
+- Scoped frame-forensic tooltip capture to the selected frame / recent selected-frame trigger and stopped enabling broad event capture automatically for frame traces.
+- Added UIProbe per-session memory start/stop/delta diagnostics.
+- Added top caller -> context-owner interaction summaries.
+- Reduced new-install session retention default from 8 to 5; existing explicit settings remain unchanged.
+
+UIProbe 1.03.001
+- Added destructive data purge controls: GUI Wipe Data (two-click confirm) and /uip wipe confirm.
+- Wipe clears stored sessions/history while preserving settings; SavedVariables shrink on logout/reload.
+- Added automatic old-session pruning (default: keep newest 8 sessions).
+- Frame ID reverse registry now uses weak values so UIProbe does not keep dead frames alive.
+- Anonymous FRAME_CREATED records are suppressed by default to stop huge low-value frame floods.
+- Passive mouse tracking no longer HookScripts every hovered frame. This removes the dangerous legacy-client hook storm implicated in ERROR #132 crashes.
+- Explicit frame tracing now uses a conservative script hook set.
+- Copy View pre-formats record text as records arrive and populates the multiline EditBox in small chunks, avoiding one-frame giant export rebuilds.
+
+UIProbe 1.03.000
+================
+- Integrated the major forensic roadmap into one feature release.
+- Added whole-UI frame registry and incremental new-frame detection.
+- Added lightweight all/visible snapshots and deep mouse/named-frame snapshots.
+- Added frame geometry/state/script/region collection.
+- Added selected-frame HookScript trigger tracing.
+- Added automatic trigger watching for mouse-focused frames.
+- Added recent-trigger correlation to tooltip mutations.
+- Added selected-frame state mutation detection (anchors, size, alpha, scale,
+  strata/level, visibility, parent, mouse/keyboard/protected state).
+- Added selected-frame script replacement/change detection.
+- Added curated event recorder and opt-in RegisterAllEvents mode.
+- Added GetFramesRegisteredForEvent subscriber inspection.
+- Added snapshot diffing and basic cross-session actor/frame comparison.
+- Added addon memory and scriptProfile-aware CPU snapshots.
+- Added optional Lua error timeline capture.
+- Added secure/combat-state evidence.
+- Expanded the live GUI with Inspect Mouse, Trace Mouse, Snap All, Snap Mouse,
+  Events, Profile, Errors and Diff Last2 controls.
+- Corrected terminology: GameTooltip is the TARGET; BuffButton1/BuffaloButton0 is
+  CONTEXT when it owns the tooltip. An addon touching GameTooltip is not falsely
+  described as touching the context frame itself.
+- Expanded record detail output for triggers, frame ownership, performance,
+  subscriber lists, snapshot state and session comparisons.
+
+UIProbe 1.02.000
+================
+- Added addon-attribution console and actor/source/line evidence.
+- Separated element ownership from observed mutation actor.
+
+UIProbe 1.01.002
+================
+- Added focused filtering for aura investigation.
+
+UIProbe 1.01.001
+================
+- Replaced incompatible WotLK inherited scrollbar behavior.
+- Reduced routine recorder tooltip churn.
+
+UIProbe 1.01.000
+================
+- Added live forensic console.
+
+UIProbe 1.00.000
+================
+- Initial tooltip-forensics recorder.

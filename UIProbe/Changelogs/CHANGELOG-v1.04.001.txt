@@ -1,0 +1,8 @@
+UIProbe v1.04.001
+
+- Fixed Copy View's large multiline EditBox overlapping/intercepting the Copy/Wipe
+  action row after Ctrl+A selection.
+- Moved Copy View and destructive wipe controls into a dedicated high-level action bar
+  outside the detail ScrollFrame hit region.
+- Copy/Wipe clicks now release EditBox focus; losing focus clears the giant selection
+  highlight.

@@ -1,0 +1,27 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/UIProbe-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## X-UIProbeBuild: WotLK 3.3.5a v1.05.001
+## Interface: 30300
+## Title: UIProbe
+## Notes: UI and addon forensic recorder for WotLK 3.3.5a
+## Author: Sinus_Iridum
+## Version: 1.05.001
+## X-Maintainer: Sinus_Iridum
+## SavedVariables: UIProbeDB
+
+Compat.lua
+Util.lua
+Recorder.lua
+FrameRegistry.lua
+FrameSnapshot.lua
+FrameTrace.lua
+EventTrace.lua
+Diff.lua
+Profiler.lua
+Search.lua
+ErrorTrace.lua
+MouseTrace.lua
+TooltipTrace.lua
+Export.lua
+UI.lua
+Core.lua
